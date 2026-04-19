@@ -146,7 +146,7 @@ This encoding is **lossy** — hyphens inside folder names are indistinguishable
 
 ## Contributing
 
-Issues and PRs welcome at <https://github.com/thiagobra/claude-migrate>.
+Issues and PRs welcome at <https://github.com/dennyscottjupiter-spec/claude-migrate>.
 
 ---
 
