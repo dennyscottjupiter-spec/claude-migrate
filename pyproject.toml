@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "claude-migrate"
+version = "0.1.0"
+description = "Recover Claude Code session history (--continue/--resume) after moving or renaming project folders."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Thiago", email = "thiagobra@gmail.com" }]
+keywords = ["claude", "claude-code", "migration", "cli", "history"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Environment :: Console",
+  "Topic :: Utilities",
+]
+
+# No runtime dependencies — stdlib only.
+dependencies = []
+
+[project.scripts]
+claude-migrate = "claude_migrate.cli:main"
+
+[project.urls]
+Homepage   = "https://github.com/thiagobra/claude-migrate"
+Repository = "https://github.com/thiagobra/claude-migrate"
+Issues     = "https://github.com/thiagobra/claude-migrate/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

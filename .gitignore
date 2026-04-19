@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# generated artefacts
+plan.json
+*.backup-*/
+
+# OS
+.DS_Store
+Thumbs.db
